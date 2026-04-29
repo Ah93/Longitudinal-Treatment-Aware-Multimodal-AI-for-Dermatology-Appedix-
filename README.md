@@ -1,13 +1,18 @@
-# Recent Developments in Artificial Intelligence-based Techniques for Prostate Cancer Detection: A Scoping Review
+# Recent Developments in Artificial Intelligence-Based Techniques for Prostate Cancer Detection: A Scoping Review
 
-# By Ahmed Sheikh,  Mowafa Househ, and Salem Bafjaish
+## Authors
+Ahmed Sheikh, Mowafa Househ, Salem Bafjaish
 
-# Files provided in this repo are:
+---
 
-appendix1
-appendix2
-appendix3
-appendix4
-appendix5
-appendix6
-appendix7
+## 📂 Repository Contents
+
+This repository includes the following supplementary files:
+
+- Appendix 1
+- Appendix 2
+- Appendix 3
+- Appendix 4
+- Appendix 5
+- Appendix 6
+- Appendix 7

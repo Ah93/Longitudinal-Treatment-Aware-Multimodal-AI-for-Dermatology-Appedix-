@@ -1,7 +1,7 @@
 # Recent Developments in Artificial Intelligence-Based Techniques for Prostate Cancer Detection: A Scoping Review
 
 ## Authors
-Ahmed Sheikh, Mowafa Househ, Salem Bafjaish
+Ahmed Sheikh, Mowafa Househ
 
 ---
 

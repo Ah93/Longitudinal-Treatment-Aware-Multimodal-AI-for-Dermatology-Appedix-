@@ -15,4 +15,3 @@ This repository includes the following supplementary files:
 - Appendix 4
 - Appendix 5
 - Appendix 6
-- Appendix 7
